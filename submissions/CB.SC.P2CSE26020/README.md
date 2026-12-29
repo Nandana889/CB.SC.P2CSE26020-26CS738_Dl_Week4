@@ -2,7 +2,7 @@
 
 26CS738 Deep Learning, M.Tech. CSE
 
-**Name** Nandana K
+**Name** Nandana K              
 **Roll number**  CB.SC.P2CSE26020
 
 The notebook compares a perceptron, logistic regression and multi-layer perceptrons on XOR, two moons, concentric circles and handwritten digits. It also tests what changes when a digit network is wider, deeper or stopped early.
